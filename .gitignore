@@ -1,0 +1,11 @@
+node_modules
+dist
+*.log
+.cloudflare
+.vitest
+.wrangler
+.env*
+.DS_Store
+
+# Pengaturan alat di komputer sendiri
+.claude

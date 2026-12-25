@@ -1,0 +1,10 @@
+{
+  "lucena/1": [["Rf4","Ra1","Rb1","Rc1","Rd1","Rg1","Rf3","Rf7+","Rf5","Rf8"],null,["Re5","Re3","Ra1","Rb1","Rc1","Rd1+","Rf1","Rg1","Kf7","Kf8"],null,["Kf8","Re5","Re2","Re3","Ra4","Rb4","Rc4","Rd4+","Rf4","Rg4"],null,["Kg8"],null,["Kf7","Kh7","Kh6"],null,["Ke5","Kg6"],null,["Kf6","Kh6"]],
+  "lucena/2": [["Rd1","Rg1","Re3","Re7+","Re4","Re5","Ra1","Rb1","Rh1","Re8"],null,["Rf5","Rf3","Rd1","Re1","Rg1+","Ke7","Ke8","Ra1","Rb1","Rh1"],null,["Ke8","Rf5","Rf2","Rf3","Rd4","Re4","Ra4","Rb4","Rg4+","Rh4"],null,["Kd8"],null,["Kc7","Ke7","Kc6"],null,["Kd6","Kf5"],null,["Ke6","Kc6"]],
+  "menteri-lawan-pion/1": [["Qg2+","Qg4+","Qh2+"],null,["Qf4+","Qd5","Qf5+","Qb2","Qh2+","Qc5+","Qh5","Qa1","Qd6","Qf6+"],null,["Qc4+","Qg4+","Qb2","Qe5+"],null,["Qb1","Qh1","Qc2","Qa4","Qd4+","Qf4+","Qg4","Qd5","Qf5+","Qh4+"],null,["Qe4+","Qc3","Qg3+"],null,["Ka2","Kb4","Qe4","Qe6","Qd3","Qf3+","Ka4","Qf2","Qe5","Qe7","Qe8","Qd4","Qf4","Qg1+","Qb3+","Qc3","Qg3","Qh3","Qc5","Qg5","Qb6","Qh6","Qa7"],null,["Qf4","Kc3","Qc5+","Qg5","Ka2","Qf2","Qh6","Kb4","Kc4","Ka3","Ka4"],null,["Qe3","Qd3","Qf3+","Qd4","Qa1+","Qc2+","Qb4","Qc4","Qc6","Kc4","Qb2","Qg3","Qh3","Qc5","Qf6","Qc7","Qg7","Qc8","Kb2","Qa5","Qh8","Kb4","Ka2","Ka3","Ka4"],null,["Qf4","Qg5","Qc3+","Qe3","Qb2+","Qc5+","Qc7+","Kc3","Ka2","Ka3"]],
+  "menteri-lawan-pion/2": [["Ka2"],null,[],null,[],null],
+  "philidor/1": [null,["Rh1","Rh2","Rh3","Rh4","Ra6","Kd8","Kf8"],null,["Rg1","Rg2","Rg3","Rg4","Rb6","Kd8","Kf8"],null,["Rh2","Rh3","Rh4"],null,[],null,["Rb1","Rc1","Rf1","Rg1","Rh1","Rd2","Rd3","Kd8","Kf8"]],
+  "philidor/2": [null,["Ra1","Ra2","Ra3","Ra4","Rh6","Kc8","Ke8"],null,["Rb2","Rb3","Rb4"],null,[],null,["Ra1","Rb1","Rc1","Rf1","Rh1","Re2","Re3","Kc8","Ke8"],null,[]],
+  "terobosan/1": [["Kg2"],null,[],null,[]],
+  "terobosan/2": [["Kg2"],null,[],null,[]]
+}
