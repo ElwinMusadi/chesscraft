@@ -74,12 +74,17 @@ npm run build    # hasil produksi di dist/
 
 Tayang di <https://chesscraft.elwinlabs.dev>. ChessCraft adalah situs statis, jadi cukup dilayani Cloudflare Workers Static Assets tanpa kode server. Pengaturannya, termasuk alamatnya, ada di `cloudflare.config.ts`.
 
-```powershell
-npx cf auth login
-npm run deploy
-```
+Setiap push ke cabang `main` diterbitkan otomatis oleh Cloudflare Workers Builds:
 
-Masuk cukup sekali per komputer. `npm run deploy` menjalankan tes, membangun `dist`, lalu menerbitkannya. Untuk memeriksa tanpa menerbitkan, jalankan `npx cf deploy dist --dry-run` setelah `npm run build`.
+| Pengaturan | Isi |
+| --- | --- |
+| Repo dan cabang | `ElwinMusadi/chesscraft`, `main` |
+| Perintah build | `npm test && npm run build` |
+| Perintah deploy | `npx cf deploy dist` |
+
+Kalau tes atau build gagal, situs yang tayang tidak berubah. Cabang selain `main` tidak dibangun. Riwayat dan log build ada di dasbor Cloudflare, di Worker `chesscraft`.
+
+Untuk memeriksa tanpa menerbitkan, jalankan `npx cf deploy dist --dry-run` setelah `npm run build`. Dalam keadaan darurat, `npm run deploy` tetap bisa menerbitkan dari komputer sendiri setelah masuk dengan `npx cf auth login`.
 
 Progres terikat pada alamat situs. Untuk membawa progres dari `localhost` ke situs yang sudah tayang, pakai **Unduh cadangan** dan **Pulihkan cadangan** di halaman Progres.
 
